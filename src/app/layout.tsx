@@ -41,7 +41,7 @@ export const viewport: Viewport = {
 
 const themeScript = `(function(){try{var saved=localStorage.getItem("fixtree-theme");var dark=saved?saved==="dark":true;document.documentElement.classList.toggle("dark",dark);}catch(e){document.documentElement.classList.add("dark");}})();`;
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
